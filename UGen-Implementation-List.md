@@ -17,11 +17,11 @@
 
 #### BasicOpsUGen.sc
 - [ ] BasicOpUGen
-- [ ] UnaryOpUGen
-- [ ] BinaryOpUGen
-- [ ] MulAdd
-- [ ] Sum3
-- [ ] Sum4
+- [x] UnaryOpUGen
+- [x] BinaryOpUGen
+- [x] MulAdd
+- [x] Sum3
+- [x] Sum4
 
 #### BufIO.sc
 - [ ] PlayBuf
@@ -78,17 +78,17 @@
 - [ ] DelayProcess
 
 #### Delays.sc
-- [ ] Delay1
-- [ ] Delay2
-- [ ] DelayN
-- [ ] DelayL
-- [ ] DelayC
-- [ ] CombN
-- [ ] CombL
-- [ ] CombC
-- [ ] AllpassN
-- [ ] AllpassL
-- [ ] AllpassC
+- [x] Delay1
+- [x] Delay2
+- [x] DelayN
+- [x] DelayL
+- [x] DelayC
+- [x] CombN
+- [x] CombL
+- [x] CombC
+- [x] AllpassN
+- [x] AllpassL
+- [x] AllpassC
 - [ ] BufDelayN
 - [ ] BufDelayL
 - [ ] BufDelayC
@@ -149,8 +149,8 @@
 - [ ] PauseSelfWhenDone
 - [ ] Pause
 - [ ] Free
-- [ ] EnvGen
-- [ ] Linen
+- [x] EnvGen
+- [x] Linen
 
 #### FFT.sc
 - [ ] WidthFirstUGen
@@ -216,60 +216,60 @@
 - [ ] PV_ChainUGen
 
 #### FSinOsc.sc
-- [ ] FSinOsc
-- [ ] Klang
-- [ ] Klank
+- [x] FSinOsc
+- [x] Klang
+- [x] Klank
 - [ ] DynKlank
 - [ ] DynKlang
-- [ ] Blip
-- [ ] Saw
-- [ ] Pulse
+- [x] Blip
+- [x] Saw
+- [x] Pulse
 
 #### Filter.sc
 - [ ] Filter
-- [ ] Resonz
-- [ ] OnePole
-- [ ] OneZero
-- [ ] TwoPole
-- [ ] TwoZero
-- [ ] APF
-- [ ] Integrator
-- [ ] Decay
-- [ ] Decay2
-- [ ] Lag
-- [ ] Lag2
-- [ ] Lag3
-- [ ] Ramp
-- [ ] LagUD
-- [ ] Lag2UD
-- [ ] Lag3UD
-- [ ] VarLag
-- [ ] LeakDC
-- [ ] RLPF
-- [ ] RHPF
-- [ ] LPF
-- [ ] HPF
-- [ ] BPF
-- [ ] BRF
-- [ ] MidEQ
-- [ ] LPZ1
-- [ ] HPZ1
-- [ ] Slope
+- [x] Resonz
+- [x] OnePole
+- [x] OneZero
+- [x] TwoPole
+- [x] TwoZero
+- [x] APF
+- [x] Integrator
+- [x] Decay
+- [x] Decay2
+- [x] Lag
+- [x] Lag2
+- [x] Lag3
+- [x] Ramp
+- [x] LagUD
+- [x] Lag2UD
+- [x] Lag3UD
+- [x] VarLag
+- [x] LeakDC
+- [x] RLPF
+- [x] RHPF
+- [x] LPF
+- [x] HPF
+- [x] BPF
+- [x] BRF
+- [x] MidEQ
+- [x] LPZ1
+- [x] HPZ1
+- [x] Slope
 - [ ] Changed
-- [ ] LPZ2
-- [ ] HPZ2
-- [ ] BPZ2
-- [ ] BRZ2
+- [x] LPZ2
+- [x] HPZ2
+- [x] BPZ2
+- [x] BRZ2
 - [ ] Median
-- [ ] Slew
-- [ ] FOS
-- [ ] SOS
-- [ ] Ringz
+- [x] Slew
+- [x] FOS
+- [x] SOS
+- [x] Ringz
 - [ ] Formlet
-- [ ] DetectSilence
+- [x] DetectSilence
 
 #### FreeVerb.sc
-- [ ] FreeVerb
+- [x] FreeVerb
 - [ ] FreeVerb2
 
 #### GVerb.sc
@@ -297,19 +297,19 @@
 
 #### InOut.sc
 - [ ] ControlName
-- [ ] Control
+- [x] Control
 - [ ] AudioControl
-- [ ] TrigControl
-- [ ] LagControl
+- [x] TrigControl
+- [x] LagControl
 - [ ] AbstractIn
-- [ ] In
+- [x] In
 - [ ] LocalIn
 - [ ] LagIn
 - [ ] InFeedback
 - [ ] InTrig
 - [ ] AbstractOut
-- [ ] Out
-- [ ] ReplaceOut
+- [x] Out
+- [x] ReplaceOut
 - [ ] OffsetOut
 - [ ] LocalOut
 - [ ] XOut
@@ -319,17 +319,17 @@
 #### InfoUGens.sc
 - [ ] InfoUGenBase
 - [ ] BufInfoUGenBase
-- [ ] SampleRate
-- [ ] SampleDur
-- [ ] RadiansPerSample
-- [ ] BlockSize
-- [ ] ControlRate
-- [ ] ControlDur
-- [ ] SubsampleOffset
-- [ ] NumOutputBuses
-- [ ] NumInputBuses
-- [ ] NumAudioBuses
-- [ ] NumControlBuses
+- [x] SampleRate
+- [x] SampleDur
+- [x] RadiansPerSample
+- [x] BlockSize
+- [x] ControlRate
+- [x] ControlDur
+- [x] SubsampleOffset
+- [x] NumOutputBuses
+- [x] NumInputBuses
+- [x] NumAudioBuses
+- [x] NumControlBuses
 - [ ] NumBuffers
 - [ ] NodeID
 - [ ] NumRunningSynths
@@ -347,24 +347,24 @@
 - [ ] InterplChord
 
 #### Line.sc
-- [ ] Line
-- [ ] XLine
-- [ ] LinExp
-- [ ] LinLin
+- [x] Line
+- [x] XLine
+- [x] LinExp
+- [x] LinLin
 - [ ] AmpComp
 - [ ] AmpCompA
-- [ ] K2A
-- [ ] A2K
-- [ ] T2K
-- [ ] T2A
-- [ ] DC
-- [ ] Silent
+- [x] K2A
+- [x] A2K
+- [x] T2K
+- [x] T2A
+- [x] DC
+- [x] Silent
 
 #### MacUGens.sc
-- [ ] MouseX
-- [ ] MouseY
-- [ ] MouseButton
-- [ ] KeyState
+- [x] MouseX
+- [x] MouseY
+- [x] MouseButton
+- [x] KeyState
 
 #### MachineListening.sc
 - [ ] BeatTrack
@@ -387,56 +387,56 @@
 #### Noise.sc
 - [ ] RandSeed
 - [ ] RandID
-- [ ] Rand
-- [ ] IRand
-- [ ] TRand
-- [ ] TIRand
-- [ ] LinRand
-- [ ] NRand
-- [ ] ExpRand
-- [ ] TExpRand
-- [ ] CoinGate
+- [x] Rand
+- [x] IRand
+- [x] TRand
+- [x] TIRand
+- [x] LinRand
+- [x] NRand
+- [x] ExpRand
+- [x] TExpRand
+- [x] CoinGate
 - [ ] TWindex
-- [ ] WhiteNoise
-- [ ] BrownNoise
-- [ ] PinkNoise
-- [ ] ClipNoise
-- [ ] GrayNoise
-- [ ] Crackle
-- [ ] Logistic
+- [x] WhiteNoise
+- [x] BrownNoise
+- [x] PinkNoise
+- [x] ClipNoise
+- [x] GrayNoise
+- [x] Crackle
+- [x] Logistic
 - [ ] Rossler
-- [ ] LFNoise0
-- [ ] LFNoise1
-- [ ] LFNoise2
-- [ ] LFClipNoise
-- [ ] LFDNoise0
-- [ ] LFDNoise1
-- [ ] LFDNoise3
-- [ ] LFDClipNoise
+- [x] LFNoise0
+- [x] LFNoise1
+- [x] LFNoise2
+- [x] LFClipNoise
+- [x] LFDNoise0
+- [x] LFDNoise1
+- [x] LFDNoise3
+- [x] LFDClipNoise
 - [ ] Hasher
 - [ ] MantissaMask
-- [ ] Dust
-- [ ] Dust2
+- [x] Dust
+- [x] Dust2
 - [ ] LinCong
 
 #### Osc.sc
 - [ ] Osc
-- [ ] SinOsc
-- [ ] SinOscFB
+- [x] SinOsc
+- [x] SinOscFB
 - [ ] OscN
 - [ ] VOsc
 - [ ] VOsc3
 - [ ] COsc
 - [ ] Formant
-- [ ] LFSaw
-- [ ] LFPar
-- [ ] LFCub
-- [ ] LFTri
-- [ ] LFGauss
-- [ ] LFPulse
-- [ ] VarSaw
-- [ ] Impulse
-- [ ] SyncSaw
+- [x] LFSaw
+- [x] LFPar
+- [x] LFCub
+- [x] LFTri
+- [x] LFGauss
+- [x] LFPulse
+- [x] VarSaw
+- [x] Impulse
+- [x] SyncSaw
 - [ ] Index
 - [ ] WrapIndex
 - [ ] IndexInBetween
@@ -456,7 +456,7 @@
 - [ ] PSinGrain
 
 #### Pan.sc
-- [ ] Pan2
+- [x] Pan2
 - [ ] LinPan2
 - [ ] Pan4
 - [ ] Balance2
@@ -466,8 +466,8 @@
 - [ ] BiPanB2
 - [ ] DecodeB2
 - [ ] PanAz
-- [ ] XFade2
-- [ ] LinXFade2
+- [x] XFade2
+- [x] LinXFade2
 
 #### PartConv.sc
 - [ ] PartConv
@@ -509,32 +509,32 @@
 - [ ] SystemSynthDefs
 
 #### Trig.sc
-- [ ] Trig1
-- [ ] Trig
+- [x] Trig1
+- [x] Trig
 - [ ] SendTrig
 - [ ] SendReply
 - [ ] TDelay
-- [ ] Latch
-- [ ] Gate
-- [ ] PulseCount
-- [ ] Peak
-- [ ] RunningMin
-- [ ] RunningMax
-- [ ] Stepper
-- [ ] PulseDivider
-- [ ] SetResetFF
-- [ ] ToggleFF
-- [ ] ZeroCrossing
-- [ ] Timer
-- [ ] Sweep
-- [ ] Phasor
-- [ ] PeakFollower
+- [x] Latch
+- [x] Gate
+- [x] PulseCount
+- [x] Peak
+- [x] RunningMin
+- [x] RunningMax
+- [x] Stepper
+- [x] PulseDivider
+- [x] SetResetFF
+- [x] ToggleFF
+- [x] ZeroCrossing
+- [x] Timer
+- [x] Sweep
+- [x] Phasor
+- [x] PeakFollower
 - [ ] Pitch
-- [ ] InRange
+- [x] InRange
 - [ ] InRect
-- [ ] Fold
-- [ ] Clip
-- [ ] Wrap
+- [x] Fold
+- [x] Clip
+- [x] Wrap
 - [ ] Schmidt
 - [ ] ModDif
 - [ ] MostChange
