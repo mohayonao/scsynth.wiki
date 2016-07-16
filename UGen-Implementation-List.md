@@ -103,33 +103,33 @@
 - [ ] DelTapRd
 
 #### Demand.sc
-- [ ] Demand
-- [ ] Duty
-- [ ] TDuty
+- [x] Demand
+- [x] Duty
+- [x] TDuty
 - [ ] TDuty_old
 - [ ] DemandEnvGen
 - [ ] DUGen
-- [ ] Dseries
-- [ ] Dgeom
+- [x] Dseries
+- [x] Dgeom
 - [ ] Dbufrd
 - [ ] Dbufwr
 - [ ] ListDUGen
-- [ ] Dseq
-- [ ] Dser
-- [ ] Dshuf
-- [ ] Drand
-- [ ] Dxrand
-- [ ] Dwrand
-- [ ] Dswitch1
-- [ ] Dswitch
-- [ ] Dwhite
-- [ ] Diwhite
-- [ ] Dbrown
-- [ ] Dibrown
-- [ ] Dstutter
+- [x] Dseq
+- [x] Dser
+- [x] Dshuf
+- [x] Drand
+- [x] Dxrand
+- [x] Dwrand
+- [x] Dswitch1
+- [x] Dswitch
+- [x] Dwhite
+- [x] Diwhite
+- [x] Dbrown
+- [x] Dibrown
+- [x] Dstutter
 - [ ] Dconst
 - [ ] Donce
-- [ ] Dreset
+- [x] Dreset
 - [ ] Dpoll
 - [ ] Dunique
 
