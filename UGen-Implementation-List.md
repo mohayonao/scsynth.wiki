@@ -67,11 +67,11 @@
 - [ ] CheckBadValues
 
 #### Compander.sc
-- [ ] Amplitude
-- [ ] Compander
-- [ ] CompanderD
-- [ ] Normalizer
-- [ ] Limiter
+- [x] Amplitude
+- [x] Compander
+- [x] CompanderD
+- [x] Normalizer
+- [x] Limiter
 
 #### DelayWr.sc
 - [ ] PingPong
@@ -358,7 +358,7 @@
 - [x] T2K
 - [x] T2A
 - [x] DC
-- [x] Silent
+- [ ] Silent
 
 #### MacUGens.sc
 - [x] MouseX
