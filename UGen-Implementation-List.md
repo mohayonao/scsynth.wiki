@@ -219,8 +219,8 @@
 - [x] FSinOsc
 - [x] Klang
 - [x] Klank
-- [ ] DynKlank
-- [ ] DynKlang
+- [x] _DynKlank_
+- [x] _DynKlang_
 - [x] Blip
 - [x] Saw
 - [x] Pulse
@@ -255,7 +255,7 @@
 - [x] LPZ1
 - [x] HPZ1
 - [x] Slope
-- [ ] Changed
+- [x] _Changed_
 - [x] LPZ2
 - [x] HPZ2
 - [x] BPZ2
@@ -310,9 +310,9 @@
 - [ ] AbstractOut
 - [x] Out
 - [x] ReplaceOut
-- [ ] OffsetOut
+- [x] OffsetOut
 - [ ] LocalOut
-- [ ] XOut
+- [x] XOut
 - [ ] SharedOut
 - [ ] SharedIn
 
@@ -358,7 +358,7 @@
 - [x] T2K
 - [x] T2A
 - [x] DC
-- [ ] Silent
+- [x] _Silent_
 
 #### MacUGens.sc
 - [x] MouseX
@@ -378,8 +378,8 @@
 - [ ] SpecCentroid
 
 #### Mix.sc
-- [ ] Mix
-- [ ] NumChannels
+- [x] _Mix_
+- [x] _NumChannels_
 
 #### MoogFF.sc
 - [ ] MoogFF
@@ -445,9 +445,9 @@
 - [ ] IndexL
 - [ ] DegreeToKey
 - [x] Select
-- [ ] SelectX
-- [ ] LinSelectX
-- [ ] SelectXFocus
+- [x] _SelectX_
+- [x] _LinSelectX_
+- [x] _SelectXFocus_
 - [ ] Vibrato
 - [ ] TChoose
 - [ ] TWChoose
