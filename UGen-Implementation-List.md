@@ -444,7 +444,7 @@
 - [ ] Shaper
 - [ ] IndexL
 - [ ] DegreeToKey
-- [ ] Select
+- [x] Select
 - [ ] SelectX
 - [ ] LinSelectX
 - [ ] SelectXFocus
@@ -459,7 +459,7 @@
 - [x] Pan2
 - [ ] LinPan2
 - [ ] Pan4
-- [ ] Balance2
+- [x] Balance2
 - [ ] Rotate2
 - [ ] PanB
 - [ ] PanB2
