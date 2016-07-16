@@ -351,8 +351,8 @@
 - [x] XLine
 - [x] LinExp
 - [x] LinLin
-- [ ] AmpComp
-- [ ] AmpCompA
+- [x] AmpComp
+- [x] AmpCompA
 - [x] K2A
 - [x] A2K
 - [x] T2K
