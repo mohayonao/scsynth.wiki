@@ -391,7 +391,6 @@
 - [x] GrayNoise
 - [x] Crackle
 - [x] Logistic
-- [ ] Rossler
 - [x] LFNoise0
 - [x] LFNoise1
 - [x] LFNoise2
