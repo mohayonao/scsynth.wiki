@@ -202,7 +202,6 @@
 - [ ] RunningSum
 
 #### FFTUnpacking.sc
-- [ ] Magical
 - [ ] UnpackFFT
 - [ ] Unpack1FFT
 - [ ] PackFFT
