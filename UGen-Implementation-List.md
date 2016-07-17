@@ -16,7 +16,6 @@
 - [ ] BHiPass4
 
 #### BasicOpsUGen.sc
-- [ ] BasicOpUGen
 - [x] UnaryOpUGen
 - [x] BinaryOpUGen
 - [x] MulAdd
@@ -106,14 +105,11 @@
 - [x] Demand
 - [x] Duty
 - [x] TDuty
-- [ ] TDuty_old
 - [ ] DemandEnvGen
-- [ ] DUGen
 - [x] Dseries
 - [x] Dgeom
 - [ ] Dbufrd
 - [ ] Dbufwr
-- [ ] ListDUGen
 - [x] Dseq
 - [x] Dser
 - [x] Dshuf
@@ -137,9 +133,6 @@
 - [ ] DiskOut
 - [ ] DiskIn
 - [ ] VDiskIn
-
-#### Env.sc
-- [ ] Env
 
 #### EnvGen.sc
 - [ ] Done
@@ -226,7 +219,6 @@
 - [x] Pulse
 
 #### Filter.sc
-- [ ] Filter
 - [x] Resonz
 - [x] OnePole
 - [x] OneZero
@@ -296,18 +288,15 @@
 - [ ] IEnvGen
 
 #### InOut.sc
-- [ ] ControlName
 - [x] Control
 - [ ] AudioControl
 - [x] TrigControl
 - [x] LagControl
-- [ ] AbstractIn
 - [x] In
 - [ ] LocalIn
 - [ ] LagIn
 - [ ] InFeedback
 - [ ] InTrig
-- [ ] AbstractOut
 - [x] Out
 - [x] ReplaceOut
 - [x] OffsetOut
@@ -491,22 +480,6 @@
 - [x] _SplayAz_
 - [x] _SplayZ_
 
-#### SynthDef.sc
-- [ ] SynthDef
-
-#### SynthDefOld.sc
-- [ ] SynthDefOld
-
-#### SynthDesc.sc
-- [ ] IODesc
-- [ ] SynthDesc
-- [ ] SynthDescLib
-- [ ] AbstractMDPlugin
-- [ ] TextArchiveMDPlugin
-
-#### SystemSynthDefs.sc
-- [ ] SystemSynthDefs
-
 #### Trig.sc
 - [x] Trig1
 - [x] Trig
@@ -540,10 +513,3 @@
 - [ ] LeastChange
 - [ ] LastValue
 - [ ] SendPeakRMS
-
-#### UGen.sc
-- [ ] UGen
-- [ ] PureUGen
-- [ ] MultiOutUGen
-- [ ] PureMultiOutUGen
-- [ ] OutputProxy
