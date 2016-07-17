@@ -252,7 +252,7 @@
 - [x] HPZ2
 - [x] BPZ2
 - [x] BRZ2
-- [ ] Median
+- [x] Median
 - [x] Slew
 - [x] FOS
 - [x] SOS
