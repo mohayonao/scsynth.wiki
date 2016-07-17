@@ -262,7 +262,7 @@
 
 #### FreeVerb.sc
 - [x] FreeVerb
-- [ ] FreeVerb2
+- [x] FreeVerb2
 
 #### GVerb.sc
 - [ ] GVerb
@@ -306,8 +306,6 @@
 - [ ] SharedIn
 
 #### InfoUGens.sc
-- [ ] InfoUGenBase
-- [ ] BufInfoUGenBase
 - [x] SampleRate
 - [x] SampleDur
 - [x] RadiansPerSample
@@ -446,10 +444,10 @@
 
 #### Pan.sc
 - [x] Pan2
-- [ ] LinPan2
+- [x] LinPan2
 - [ ] Pan4
 - [x] Balance2
-- [ ] Rotate2
+- [x] Rotate2
 - [ ] PanB
 - [ ] PanB2
 - [ ] BiPanB2
