@@ -487,10 +487,9 @@
 - [ ] Poll
 
 #### Splay.sc
-- [ ] Splay
-- [ ] SplayAz
-- [ ] SplayZ
-- [ ] Please
+- [x] _Splay_
+- [x] _SplayAz_
+- [x] _SplayZ_
 
 #### SynthDef.sc
 - [ ] SynthDef
