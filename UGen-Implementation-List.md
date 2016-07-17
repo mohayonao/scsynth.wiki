@@ -256,7 +256,7 @@
 - [x] FOS
 - [x] SOS
 - [x] Ringz
-- [ ] Formlet
+- [x] Formlet
 - [x] DetectSilence
 
 #### FreeVerb.sc
@@ -382,7 +382,7 @@
 - [x] ExpRand
 - [x] TExpRand
 - [x] CoinGate
-- [ ] TWindex
+- [x] TWindex
 - [x] WhiteNoise
 - [x] BrownNoise
 - [x] PinkNoise
@@ -398,8 +398,8 @@
 - [x] LFDNoise1
 - [x] LFDNoise3
 - [x] LFDClipNoise
-- [ ] Hasher
-- [ ] MantissaMask
+- [x] Hasher
+- [x] MantissaMask
 - [x] Dust
 - [x] Dust2
 
@@ -502,9 +502,9 @@
 - [x] Fold
 - [x] Clip
 - [x] Wrap
-- [ ] Schmidt
-- [ ] ModDif
-- [ ] MostChange
-- [ ] LeastChange
-- [ ] LastValue
+- [x] Schmidt
+- [x] ModDif
+- [x] MostChange
+- [x] LeastChange
+- [x] LastValue
 - [ ] SendPeakRMS
