@@ -403,7 +403,6 @@
 - [ ] MantissaMask
 - [x] Dust
 - [x] Dust2
-- [ ] LinCong
 
 #### Osc.sc
 - [ ] Osc
