@@ -105,7 +105,7 @@
 - [x] Demand
 - [x] Duty
 - [x] TDuty
-- [ ] DemandEnvGen
+- [x] DemandEnvGen
 - [x] Dseries
 - [x] Dgeom
 - [ ] Dbufrd
@@ -498,7 +498,7 @@
 - [x] PeakFollower
 - [ ] Pitch
 - [x] InRange
-- [ ] InRect
+- [x] InRect
 - [x] Fold
 - [x] Clip
 - [x] Wrap
